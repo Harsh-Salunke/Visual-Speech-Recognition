@@ -1,4 +1,4 @@
-# Visual Speech Recognition (LipNet)
+# Visual Speech Recognition 
 
 An end-to-end deep learning project for **Visual Speech Recognition (Lip-Reading)**. This project leverages a 3D Convolutional Neural Network (Conv3D) combined with Bidirectional Gated Recurrent Units (BiGRU) and Connectionist Temporal Classification (CTC) loss to transcribe speech from silent video clips.
 
