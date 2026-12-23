@@ -1,0 +1,22 @@
+# ---- Dataset (GRID corpus: ~2-3 GB, too large for Git) ----
+data/
+*.mpg
+*.align
+
+# ---- Trained model artifacts ----
+*.keras
+*.h5
+models/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
